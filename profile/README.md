@@ -13,11 +13,11 @@ We build infrastructure for private AI deployment on customer-owned hardware. Ou
 ## Focus areas
 
 - Distributed GGUF inference across mixed GPU and Apple Silicon fleets
-- - Domain-calibrated quantization that preserves safety alignment
-  - - Gossip-based cluster coordination (libp2p, Kademlia DHT)
-    - - MoE expert caching, offloading, and routing-aware scheduling
-      - - Air-gap deployment and enterprise packaging
-       
-        - ## Location
-       
-        - Nova Scotia, Canada
+- Domain-calibrated quantization that preserves safety alignment
+- Gossip-based cluster coordination (libp2p, Kademlia DHT)
+- MoE expert caching, offloading, and routing-aware scheduling
+- Air-gap deployment and enterprise packaging
+
+## Location
+
+Nova Scotia, Canada
